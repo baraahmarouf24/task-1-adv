@@ -7,13 +7,13 @@ through a simple and clean user interface.
 
 ##Features
 
-*Display books as cards (Title, Author, Category, Availability).
-*Filter books by category
-*Search books by title or author
-*Toggle book availability (Available / Borrowed)
-*Add books to the library
-*Remove books from the library
-*Display extended information about each book
+-Display books as cards (Title, Author, Category, Availability).
+-Filter books by category
+-Search books by title or author
+-Toggle book availability (Available / Borrowed)
+-Add books to the library
+-Remove books from the library
+-Display extended information about each book
 
 ##OOP Consepts Used
 
