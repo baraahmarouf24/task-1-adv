@@ -8,6 +8,7 @@ through a simple and clean user interface.
 ##Features
 
 -Display books as cards (Title, Author, Category, Availability)
+
 -Filter books by category
 -Search books by title or author
 -Toggle book availability (Available / Borrowed)
