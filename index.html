@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+            <i class="fa-solid fa-book"></i>
+            <h2>Our Libray</h2>
+
+        </div>
+     <div class="container">
+        
+        <div class="filters">
+        <div class="search-div">
+            <input type="search" name="" id="searchInput" placeholder="Enter a title or author....">
+            <i class="fa-solid fa-search"  ></i>
+        </div>
+        <div>
+ <label for="searchByCategory">Choose a category:</label>
+
+<select id="searchByCategory" name="categories">
+    <option value="all" selected>All</option>
+    <option value="licerature">Licerature</option>
+  <option value="programming">Programming</option>
+  <option value="science">Science</option>
+  <option value="history">History</option>
+</select>
+            
+        </div>
+
+        </div>
+       
+      
+        <div class="books" id="books">
+             
+              <div class="card">
+                <div class="content">
+                <h2>book title</h2>
+                <p style="font-weight: bold;">By
+                    <span class="author">author</span>
+                </p>
+                
+                <span class="category">category</span>
+                <div style="text-align:end ;">
+                <i class="fa fa-circle" style="font-size: 8px;"></i>
+                <span>Available</spanp>
+
+                </div>
+                
+                </div>
+                <div class="card-footer">
+                    
+                    <div >
+                        <button style="cursor: pointer;">show more</button>
+                        <i></i>
+                    </div>
+                    <div>
+                    <button class="btn update">Update Status</button>
+                    <button class="btn remove">Remove</button>
+
+                    </div>
+                </div>
+             
+             </div>
+                
+              
+              
+             
+               
+             
+             
+          
+             </div>
+             <div >
+   <button class="btn add-btn" id="addBtnClicked">Add New Book +</button>
+
+
+  </div>
+    
+        </div>
+        <div>
+
+<div id="modalOverlay" class="modal-overlay">
+    <div class="modal-box">
+        <span id="closeModal" class="close-icon">&times;</span>
+        <h2>Add New Book</h2>
+        <form id="addBookForm">
+            <div class="input-group">
+                <input type="text" id="newTitle" placeholder="Book Title" required>
+                <input type="text" id="newAuthor" placeholder="Author Name" required>
+               <input type="number" id="newPrice" placeholder="Price" required>
+                <input type="text" id="newLocation" placeholder="Location Code (Optional)">
+                <select id="newCategory" >
+                    <option value="licerature">Licerature</option>
+                    <option value="programming">Programming</option>
+                    <option value="science">Science</option>
+                    <option value="history">History</option>
+                </select>
+                
+            </div>
+          
+            <button style=" margin:auto; display:block;padding:10px" id="newBook" >add Book</button>
+
+
+           
+        </form>
+    </div>
+</div>
+
+
+        </div>
+        <script src="index.js"></script>
+
+
+ 
+</body>
+</html>
